@@ -24,6 +24,16 @@ x install jenv
 | Sh | 40 | 10 | 15 | 2 |
 | Zsh | 31 | 2 | 8 | 2 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **3.1 / 10**
+
+评分最低的几项:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (3/10) — Found 6/17 approved changesets -- score normalized to 3
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/jenv/jenv>
@@ -47,12 +57,12 @@ x install jenv
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 2 | 1 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 2 | 2 | 1 | 0 |
-| 360d | 2025-12-11 | 0 | 1 | 3 | 4 | 3 | 8 |
-| last720d | 2024-12-16 | 3 | 16 | 3 | 8 | 6 | 60 |
+| 30d | 2026-11-08 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 2 | 1 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 2 | 2 | 1 | 0 |
+| 360d | 2025-12-13 | 0 | 1 | 3 | 4 | 3 | 5 |
+| last720d | 2024-12-18 | 3 | 16 | 3 | 8 | 6 | 60 |
 
 ## 改进这些数据
 
@@ -63,4 +73,4 @@ jenv 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:39:25Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:45:44Z._

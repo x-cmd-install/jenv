@@ -24,6 +24,16 @@ Total: **1,914** lines of code across **80** files in the top 5 languages.
 | Sh | 40 | 10 | 15 | 2 |
 | Zsh | 31 | 2 | 8 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.1 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (3/10) — Found 6/17 approved changesets -- score normalized to 3
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+
 ## Source
 
 - **Upstream**: <https://github.com/jenv/jenv>
@@ -47,12 +57,12 @@ Total: **1,914** lines of code across **80** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 2 | 1 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 2 | 2 | 1 | 0 |
-| 360d | 2025-12-11 | 0 | 1 | 3 | 4 | 3 | 8 |
-| last720d | 2024-12-16 | 3 | 16 | 3 | 8 | 6 | 60 |
+| 30d | 2026-11-08 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 2 | 1 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 2 | 2 | 1 | 0 |
+| 360d | 2025-12-13 | 0 | 1 | 3 | 4 | 3 | 5 |
+| last720d | 2024-12-18 | 3 | 16 | 3 | 8 | 6 | 60 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for jenv lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:39:25Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:45:43Z._
