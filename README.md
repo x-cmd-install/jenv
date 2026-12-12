@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,678 · **Forks**: 395 · **Open issues**: 294 · **Contributors**: 85
+- **Stars**: 6,678 · **Forks**: 395 · **Open issues**: 296 · **Contributors**: 85
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 123 · **Open PRs**: 13 · **Closed issues**: 226 · **Open issues**: 68 · **Commits**: 388
+- **Releases**: 8 · **Merged PRs**: 123 · **Open PRs**: 16 · **Closed issues**: 227 · **Open issues**: 69 · **Commits**: 388
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 2 | 1 | 0 | 0 |
-| last180d | 2026-06-14 | 0 | 0 | 2 | 2 | 1 | 0 |
-| 360d | 2025-12-16 | 0 | 1 | 3 | 3 | 3 | 5 |
-| last720d | 2024-12-21 | 3 | 16 | 3 | 7 | 6 | 60 |
+| 30d | 2026-11-12 | 0 | 0 | 5 | 0 | 2 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 5 | 0 | 2 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 5 | 1 | 2 | 0 |
+| last180d | 2026-06-15 | 0 | 0 | 5 | 3 | 2 | 0 |
+| 360d | 2025-12-17 | 0 | 1 | 6 | 4 | 4 | 5 |
+| last720d | 2024-12-22 | 3 | 16 | 6 | 8 | 7 | 60 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for jenv lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:12:15Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:12:00Z._
