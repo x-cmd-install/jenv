@@ -1,14 +1,3 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: jenv
-  binname: jenv
-  visiblename: jenv
-  version: 0.6.0
-  origversion: 0.6.0-1
-  status: newest
-  summary: Manage your Java environment
-  licenses:
-    - MIT
 - repo: arch
   subrepo: extra
   srcname: jenv
@@ -83,6 +72,17 @@
   summary: Manage your Java environment
   licenses:
     - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: jenv
+  binname: jenv
+  visiblename: jenv
+  version: 0.6.0
+  origversion: 0.6.0-1
+  status: newest
+  summary: Manage your Java environment
+  licenses:
+    - MIT
 - repo: slackbuilds
   srcname: development/jenv
   visiblename: development/jenv
@@ -93,3 +93,15 @@
     - belka@caraus.de
   categories:
     - development
+- repo: vaur
+  srcname: jenv-git
+  binname: jenv-git
+  visiblename: jenv-git
+  version: 0.5.4.r2.9bbc5eb
+  origversion: 0.5.4.r2.9bbc5eb-1
+  status: rolling
+  summary: A command line tool to manage your Java environment
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
